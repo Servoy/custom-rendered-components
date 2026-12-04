@@ -5,7 +5,7 @@
     "types": ["vitest/globals"]
   },
   "include": [
-    "src/**/*.spec.ts",
-    "src/**/*.ts"
+    "**/*.spec.ts",
+    "**/*.ts"
   ]
 }

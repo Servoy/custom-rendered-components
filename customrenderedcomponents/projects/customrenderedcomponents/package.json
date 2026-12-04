@@ -1,11 +1,13 @@
 {
   "name": "@servoy/customrenderedcomponents",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "version": "2026.9.2-pre",
   "dependencies": {
     "@angular/cdk": "^22",
     "@types/sortablejs": "^1.15.0",
-    "sortablejs": "<2",
-    "tslib": "*"
+    "sortablejs": "<2"
   },
   "license": "MIT",
   "repository": {
