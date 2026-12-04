@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@angular/build": "^22.1.4",
-    "@angular/cli": "22.1.4",
+    "@angular/cli": "22.3.0",
     "@angular/compiler": "22.1.2",
     "@angular/compiler-cli": "22.1.2",
     "@angular/localize": "22.1.2",
