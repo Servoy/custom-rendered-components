@@ -39,12 +39,12 @@
     "@vitest/coverage-v8": "^4.1.10",
     "adm-zip": "0.6.0",
     "angular-eslint": "^22.1.0",
-    "eslint": "^10.8.1",
+    "eslint": "^10.16.0",
     "eslint-plugin-only-warn": "1.2.1",
     "jsdom": "^30.0.1",
     "ng-packagr": "22.1.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.10"
   }
 }
